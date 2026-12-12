@@ -1,9 +1,8 @@
-Hi, I’m Arthi 👋
-B.Tech student specializing in Artificial Intelligence & Data Science.
+Hi, I'm Arthi 👋
 
-I have hands-on experience in data analysis, AWS Cloud, and web development, with a strong interest in building practical, real-world solutions.
+I'm a B.Tech graduate in Artificial Intelligence and Data Science(2026) with hands-on experience in Data Analytics, AWS Cloud, and Web Development.
 
-I enjoy working on projects that turn data into meaningful insights and continuously strive to improve my technical and problem-solving skills.
+I enjoy building practical projects, solving real-world problems, and turning ideas into useful solutions. I'm continuously exploring new technologies and strengthening my technical skills.
 
-Open to collaboration 🤝 and always eager to learn something new!
+ Open to professional opportunities, collaboration, and connecting with like-minded individuals.🤝
 
